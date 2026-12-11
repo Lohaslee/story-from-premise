@@ -8,9 +8,27 @@
 
 ## 安装
 
-在 Codex 里发送这句话：
+先下载整个仓库。可以用 GitHub 页面上的 **Code → Download ZIP**，也可以运行：
 
-> 用 $skill-installer 安装 https://github.com/Lohaslee/story-from-premise 根目录的 Skill。
+```bash
+git clone https://github.com/Lohaslee/story-from-premise.git
+```
+
+解压后把文件夹改名为 `story-from-premise`。按下表把整个文件夹放到对应目录。以点开头的目录位于项目根目录，`~` 代表你的用户主目录。
+
+| 客户端 | 个人安装 | 随项目安装 |
+| --- | --- | --- |
+| Codex | `~/.agents/skills/` | `.agents/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
+| VS Code + GitHub Copilot | `~/.copilot/skills/` | `.github/skills/` |
+
+例如 Claude Code 的个人安装，最后应能找到 `~/.claude/skills/story-from-premise/SKILL.md`。短剧编审流程在同一文件夹的 `references/serial-drama.md`，复制时一起带上。
+
+**Codex 也可以直接在对话里安装。** 发送「用 `$skill-installer` 安装 `https://github.com/Lohaslee/story-from-premise` 根目录的 Skill」，然后在下一轮用 `$story-from-premise` 调用。
+
+其他支持 Agent Skills 的客户端，可以在客户端文档里找 Skills 的导入入口或扫描目录。装好后，新开对话试一句「用一念成篇把这个点子写成两个故事大纲」。
 
 ## 可以这样用
 
