@@ -56,3 +56,9 @@ git clone https://github.com/Lohaslee/story-from-premise.git
 - 「把第 03 场拆成文字分镜，标出观众在哪一镜误认、在哪一镜看清真相。」
 
 [分集与分场](references/episode-script.md) · [镜头与剪辑](references/shot-editing.md)
+
+## 开一次编剧室
+
+> 用 $story-from-premise 开一次编剧室，把这一集的结尾改得更有劲。让分集编审查下一集怎么接，剪辑师查揭晓前给了观众哪些线索。把取舍写进同一版分场稿。
+
+也可以只请人物编剧看一段对白，或请导演和剪辑师一起拆一场戏。[查看编剧室的角色分工](references/writers-room.md)
